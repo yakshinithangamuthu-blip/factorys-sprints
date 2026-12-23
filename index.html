@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Factory Sprint (G0071)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <!-- Factory Background Layer -->
+    <div id="factory-background" aria-hidden="true">
+      <div class="factory-roof"></div>
+      <div class="factory-beams"></div>
+      <div class="factory-windows">
+        <div class="window"></div>
+        <div class="window"></div>
+        <div class="window"></div>
+        <div class="window"></div>
+      </div>
+      <div class="conveyor-floor">
+        <div class="hazard-stripe"></div>
+      </div>
+    </div>
+
+    <!-- Title / Start Screen -->
+    <div id="start-screen" class="overlay-screen">
+      <div class="title-card">
+        <span class="game-code">G0071</span>
+        <h1 class="game-title">Factory Sprint</h1>
+        <p class="game-subtitle">2D Industrial Racing</p>
+        <button id="start-btn" type="button">Start Game</button>
+      </div>
+    </div>
+
+    <!-- 2D Game Canvas (shown after Start Game is clicked) -->
+    <canvas id="game-canvas" width="900" height="540" hidden></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
